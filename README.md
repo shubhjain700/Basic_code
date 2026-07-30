@@ -1,7 +1,7 @@
 # Basic Python — coursework archive
 
-Forty short Python scripts written while learning the language during my B.Tech at
-GLA University (Sep – Oct 2019).
+Forty short Python scripts written while I was picking up the language in my second year
+of B.Tech at GLA University (Sep – Oct 2019).
 
 > **This is a coursework scratchpad, not a project.** It is kept public as a record of
 > where I started. Nothing here is intended to be reused. For current work see
@@ -38,7 +38,7 @@ python3 Palindrome.py
 
 ## Honest caveats
 
-These were written in a classroom, mid-lecture, and it shows:
+These were written in a classroom, mid-lecture, in my second year — and it shows:
 
 - Many files have their original exercise **commented out** and replaced with whatever was
   being demonstrated at the time — `Palindrome.py` no longer checks for a palindrome, and
